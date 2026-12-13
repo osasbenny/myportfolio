@@ -1,5 +1,5 @@
 #EXTM3U
-# OSAS LIVE | Updated 2026-12-06 14:26 UTC
+# OSAS LIVE | Updated 2026-12-13 19:57 UTC
 # Publicly indexed streams; geo restrictions, codec limitations, and availability vary.
 #EXTINF:-1 tvg-id="" group-title="News & Current Affairs",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
@@ -49,8 +49,8 @@ https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3
 http://46.32.176.50/bbcworld/index.m3u8
 #EXTINF:-1 tvg-id="bbcnews.uk@ukhd" group-title="News & Current Affairs",BBC News UK HD (1080p)
 http://45.153.96.44:8001
-#EXTINF:-1 tvg-id="aljazeera.qa@englishhd" group-title="News & Current Affairs",Al Jazeera English HD (576p)
-http://stream.mcquack.net/131/index.m3u8
+#EXTINF:-1 tvg-id="bbcnews.uk@northamerica" group-title="News & Current Affairs",BBC News North America (1080p)
+http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="plutoclassicmoviewesterns.us@ca" group-title="Movies",Pluto Classic Movie Westerns
 https://jmp2.uk/plu-66dad50215d2c60008d7afbd.m3u8
 #EXTINF:-1 tvg-id="plutotvmovies.de@gb" group-title="Movies",Pluto TV Movies GB
@@ -75,14 +75,14 @@ https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
 https://nord.ayakkabiparti.lol/bbc/index.m3u8
 #EXTINF:-1 tvg-id="bbcearth.uk@us" group-title="Documentaries & History",BBC Earth US (1080p)
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="bbcearth.uk@romania" group-title="Documentaries & History",BBC Earth Romania (576i)
-https://rundle.tv/proxy5.php?src=https://saruman1.tharen001.cfd/ert/usergenrx8ofzq1kr.m3u8
 #EXTINF:-1 tvg-id="bbcfour.uk@uk" group-title="Documentaries & History",BBC Four
 https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-id="spikeplutotv.us@sd" group-title="Documentaries & History",Spike Pluto TV
 https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8
 #EXTINF:-1 tvg-id="plutotvfood.de@gb" group-title="Documentaries & History",Pluto TV Food GB
 https://jmp2.uk/plu-5ddf930548ff9b00090d5686.m3u8
+#EXTINF:-1 tvg-id="historyasia.us@sd" group-title="Documentaries & History",History Asia (720p)
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
 #EXTINF:-1 tvg-id="musicboxclassic.cz@sd" group-title="Music TV",Music Box Classic
 http://88.212.15.50/live/mb_classic/index.m3u8
 #EXTINF:-1 tvg-id="vevocountry.us@sd" group-title="Music TV",Vevo Country
@@ -265,8 +265,6 @@ https://jmp2.uk/plu-660d5f2a635c75000828855f.m3u8
 https://jmp2.uk/plu-69fa3faab9c0f0d444e64de3.m3u8
 #EXTINF:-1 tvg-id="plutotvgameshows.us@sd" group-title="Entertainment",Pluto TV Game Shows
 https://jmp2.uk/plu-6036e7c385749f00075dbd3b.m3u8
-#EXTINF:-1 tvg-id="bbcnews.uk@northamerica" group-title="News & Current Affairs",BBC News North America (1080p)
-http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
 #EXTINF:-1 tvg-id="psmnews.mv@sd" group-title="News & Current Affairs",PSM News
 https://customer-ujex1meek7koqd9x.cloudflarestream.com/21262545317dadfa20dab4f9bd37c7c2/manifest/video.m3u8
 #EXTINF:-1 tvg-id="al24news.dz@sd" group-title="News & Current Affairs",AL24 News
@@ -309,6 +307,8 @@ https://go5lmb6oyawb-hls-live.5centscdn.com/station/3dfd3752af3d7aec5c53992c2da3
 https://tvsen6.aynaott.com/msnbc/index.m3u8
 #EXTINF:-1 tvg-id="newsy.us@sd" group-title="News & Current Affairs",Newsy (1080p)
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
+#EXTINF:-1 tvg-id="anews.tr@sd" group-title="News & Current Affairs",A News (1080p)
+https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 #EXTINF:-1 tvg-id="acntv.cm@sd" group-title="News & Current Affairs",ACN TV (1080p)
 https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
 #EXTINF:-1 tvg-id="ln24sa.za@sd" group-title="News & Current Affairs",LN24SA (1080p)
@@ -345,6 +345,8 @@ https://hls.newworldtv.com/nw-info-2/video/live.m3u8
 https://oan-plus-tcl.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="rtindia.in@hd" group-title="News & Current Affairs",RT India (1080p)
 https://mumbai-edge.smartplaytv.in/RTIndia/index.m3u8
+#EXTINF:-1 tvg-id="thepoint.gu@sd" group-title="News & Current Affairs",ThePOINT (1080p)
+https://live2.tensila.com/kusg-v-1.choice/hls/master.m3u8
 #EXTINF:-1 tvg-id="trtworld.tr@sd" group-title="News & Current Affairs",TRT World (720p)
 https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 #EXTINF:-1 tvg-id="unwebtv.us@sd" group-title="News & Current Affairs",UN Web TV (540p)
@@ -377,8 +379,6 @@ https://amg00217-newsmax-newsmax-zeasn-022k9.amagi.tv/playlist.m3u8
 https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 #EXTINF:-1 tvg-id="newsworld.hk@fast" group-title="News & Current Affairs",NewsWorld (1080p)
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8
-#EXTINF:-1 tvg-id="usatoday.us@sd" group-title="News & Current Affairs",USA TODAY (1080p)
-https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00731-gannettcoinc-usatodaynews-plex/playlist.m3u8
 #EXTINF:-1 tvg-id="30atvclassicmovies.us@sd" group-title="Movies",30A TV Classic Movies (720p)
 https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 #EXTINF:-1 tvg-id="movies.us@sd" group-title="Movies",Movies! (480p)
@@ -471,8 +471,12 @@ https://jmp2.uk/plu-655ca7aa635c3c000855d655.m3u8
 https://jmp2.uk/plu-655ca99dfbc15b00081f209c.m3u8
 #EXTINF:-1 tvg-id="plutotvkultfilmer.se@no" group-title="Movies",Pluto TV Kultfilmer NO
 https://jmp2.uk/plu-63dbe80f60bc8f0008aa7c78.m3u8
+#EXTINF:-1 tvg-id="freetvmoviesfeelgood.il@sd" group-title="Movies",FreeTV Movies Feel Good
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="gravitasmovies.us@sd" group-title="Movies",Gravitas Movies (1080p)
 https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+#EXTINF:-1 tvg-id="lifetimemovies.us@east" group-title="Movies",Lifetime Movies (1080p)
+https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
 #EXTINF:-1 tvg-id="moviesthriller.sa@sd" group-title="Movies",Movies Thriller (1080p)
 https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
 #EXTINF:-1 tvg-id="paramountmoviechannel.us@sd" group-title="Movies",Paramount Movie Channel
@@ -489,12 +493,6 @@ https://jmp2.uk/plu-61c1e1e55deef000075aed0c.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
 #EXTINF:-1 tvg-id="24hourfreemovies.us@sd" group-title="Movies",24 Hour Free Movies (720p)
 https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
-#EXTINF:-1 tvg-id="magnificentmoviesnetwork.us@sd" group-title="Movies",Magnificent Movies Network
-https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8
-#EXTINF:-1 tvg-id="grjngowesternmovies.de@sd" group-title="Movies",Grjngo Western Movies (720p)
-https://amogonetworx-grjngo-3-dk.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="historyasia.us@sd" group-title="Documentaries & History",History Asia (720p)
-https://freem3u.xyz/api/live/play.m3u8?vid=9856
 #EXTINF:-1 tvg-id="plutotvanimals.de@gb" group-title="Documentaries & History",Pluto TV Animals GB
 https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
 #EXTINF:-1 tvg-id="plutotvconspiracy.de@gb" group-title="Documentaries & History",Pluto TV Conspiracy
@@ -607,6 +605,8 @@ https://d1si3n1st4nkgb.cloudfront.net/10502/88896029/hls/master.m3u8?ads.xumo_ch
 https://amg00376-magellan-amg00376c5-samsung-au-1708.playouts.now.amagi.tv/playlist/amg00376-magellantv-magellantvnowww-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="lovetheplanet.es@en" group-title="Documentaries & History",Love The Planet (1080p)
 https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="cgtndocumentary.cn@sd" group-title="Documentaries & History",CGTN Documentary (1080p)
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="vevorb.us@sd" group-title="Music TV",Vevo R&B (1080p)
 https://d1hf773q57zx9s.cloudfront.net/Vevo_R_B.m3u8
 #EXTINF:-1 tvg-id="vevo70s.us@sd" group-title="Music TV",Vevo '70s (1080p)
@@ -673,6 +673,8 @@ http://antm.dynu.net:14285/rtp/232.84.3.144:9588
 http://mn-nl.mncdn.com/amusictv/amusicsrt.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="musicboxpolska.pl@ukraine" group-title="Music TV",Music Box Polska Ukraine
 http://777905.live.tvstitch.com/playlist.m3u8?master=57&source=aHR0cHM6Ly9obHMtY2RuMS5keXZ5YXBwLmNvbS9NdXNpYy1Cb3gvdHJhY2tzLXYxYTEvbW9uby50cy5tM3U4P3Rva2VuPWV5SmhiR2NpT2lKSVV6STFOaUlzSW5SNWNDSTZJa3BYVkNKOS5leUpqYUdGdWJtVnNYMmxrSWpvMU55d2lZMmhoYm01bGJGOXVZVzFsSWpvaVRYVnphV01nUW05NElpd2lhWEFpT2lJeE56Z3VNVE0yTGpReUxqSXlNQ0lzSW1OdmRXNTBjbmtpT2lKVmEzSmhhVzVsSWl3aWRYTmxjbDlwWkNJNk56UXdOeXdpZFhObGNsOXdhRzl1WlNJNklpc3pPREE1TXpBNU5qYzBNak1pTENKMWMyVnlYM0p2YkdWeklqcGJJbU5zYVdWdWRDSmRMQ0p3Y205bWFXeGxYMmxrSWpvMk5EY3hMQ0p6WlhOemFXOXVYMmxrSWpvaVpEQXdPVFppWmpndE1qTmxOUzAwWldVMkxXSmxNelV0Wmpnd09ETTVaV1k1WkRnMElpd2laVzUyYVhKdmJtMWxiblFpT2lKd2NtOWtkV04wYVc5dUlpd2ljR3hoZEdadmNtMGlPaUpFWlhOcmRHOXdJaXdpZFhObGNsOWhaMlZ1ZENJNklrMXZlbWxzYkdGY0x6VXVNQ0FvVjJsdVpHOTNjeUJPVkNBeE1DNHdPeUJYYVc0Mk5Ec2dlRFkwS1NCQmNIQnNaVmRsWWt0cGRGd3ZOVE0zTGpNMklDaExTRlJOVEN3Z2JHbHJaU0JIWldOcmJ5a2dRMmh5YjIxbFhDOHhOVEl1TUM0d0xqQWdVMkZtWVhKcFhDODFNemN1TXpZaUxDSmxlSEFpT2pFM09EZ3hPRFV4TmpkOS5nYUo1WGRxTjJ3djY2SnFxYldnX0dGUzY3V3lZVEVOc0JQa3VpcU1sNTVN
+#EXTINF:-1 tvg-id="memoriastvclassic.co@sd" group-title="Music TV",Memorias TV Classic (1080p)
+http://190.60.41.52:25000/play/a050/index.m3u8
 #EXTINF:-1 tvg-id="muzzone.kz@sd" group-title="Music TV",MuzzOne
 https://streams.adapto.kz/hls/live/muzzone/main_stream.m3u8
 #EXTINF:-1 tvg-id="mbcloud.sa@sd" group-title="Music TV",MBC Loud
@@ -687,6 +689,8 @@ https://janus.xpbroadcasting.com:8443/hls/xptv1.m3u8
 https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8
 #EXTINF:-1 tvg-id="vamtv.cw@sd" group-title="Music TV",VAM TV (720p)
 https://sincerecloud.stream/loadbalancer/public/J9EmQQGf.m3u8
+#EXTINF:-1 tvg-id="vh010.us@hd" group-title="Music TV",VH010 (1080p)
+https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="viptv.aw@sd" group-title="Music TV",VIP TV (720p)
 https://ed5ov1.live.opencaster.com/bkyqeDgfaukC/index.m3u8
 #EXTINF:-1 tvg-id="cknofm.ca@sd" group-title="Music TV",CKNO-FM (616p)
@@ -699,18 +703,14 @@ https://dbbv9umqcd7cs.cloudfront.net/out/v1/db15b75c3cc0400c91961468d6a232ac/ind
 https://lightningnow70-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="tjiltv.na@sd" group-title="Music TV",Tjil TV (720p)
 https://hls-1zdhtxpm-livepush.akamaized.net/live_cdn/nsM12Xw0C1xXdJ/em0Wx71z-ec6EWJb/rewind-3600.m3u8
+#EXTINF:-1 tvg-id="karaokechannel.il@sd" group-title="Music TV",Karaoke Channel
+https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="now80s.uk@sd" group-title="Music TV",Now 80s (1080p)
 https://lightningnow80-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="tzik.fr@sd" group-title="Music TV",TZiK [Not 24/7]
 https://54627d4fc5996.streamlock.net/tzik/tzik/chunklist.m3u8
 #EXTINF:-1 tvg-id="wvculp.us@sd" group-title="Music TV",WVCU-LP (1080p)
 https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
-#EXTINF:-1 tvg-id="yomtv.us@sd" group-title="Music TV",Yo! MTV (1080p)
-https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8
-#EXTINF:-1 tvg-id="acwugtv.ug@sd" group-title="Music TV",ACW UG TV (480p)
-https://live.acwugtv.com/hls/stream.m3u8
-#EXTINF:-1 tvg-id="atomictv.ro@sd" group-title="Music TV",Atomic TV (360p)
-https://atomic.streamnet.ro/atomictv.m3u8
 #EXTINF:-1 tvg-id="plutotvhandbollhighlights.se@se" group-title="Sports",Pluto TV Handboll Highlights
 https://jmp2.uk/plu-68dfa3e2cc3c6cd904052c41.m3u8
 #EXTINF:-1 tvg-id="plutotvsnooker900.se@se" group-title="Sports",Pluto TV Snooker 900 (Sweden) (720p)
@@ -723,8 +723,6 @@ https://jmp2.uk/plu-68ac55bb3efb41cd979a65ec.m3u8
 https://jmp2.uk/plu-68ac55fe3efb41cd979a6877.m3u8
 #EXTINF:-1 tvg-id="pokergo.us@us" group-title="Sports",PokerGo
 https://jmp2.uk/plu-5fc54366b04b2300072e31af.m3u8
-#EXTINF:-1 tvg-id="ssport2.tr@sd" group-title="Sports",S Sport 2
-https://bcovlive-a.akamaihd.net/29c60f23ea4840ba8726925a77fcfd0b/eu-central-1/6415845530001/profile_0/chunklist.m3u8
 #EXTINF:-1 tvg-id="brondbytv.se@dk" group-title="Sports",Brondby TV
 https://jmp2.uk/plu-685029cda1e091e16ff57fc8.m3u8
 #EXTINF:-1 tvg-id="f1channel.ie@us" group-title="Sports",F1 Channel
@@ -775,6 +773,8 @@ https://d1t5afz6qed3xk.cloudfront.net/Unbeaten.m3u8
 https://d3d85c7qkywguj.cloudfront.net/scheduler/scheduleMaster/263.m3u8
 #EXTINF:-1 tvg-id="flohockey.us@hd" group-title="Sports",FloHockey (1080p)
 https://amg02278-amg02278c2-flosports-worldwide-9916.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="floracing.us@hd" group-title="Sports",FloRacing (1080p)
+https://amg02278-amg02278c1-flosports-worldwide-7592.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="pursuitup.us@sd" group-title="Wildlife & Outdoors",PursuitUP (1080p)
 https://d1p1siomv3cm7b.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="outsidetv.us@sd" group-title="Wildlife & Outdoors",Outside TV (1080p)
@@ -801,8 +801,6 @@ https://0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com/v1/
 https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 #EXTINF:-1 tvg-id="outdooramerica.us@sd" group-title="Wildlife & Outdoors",Outdoor America (1080p)
 https://d1e354daam8g5r.cloudfront.net/playlist.m3u8
-#EXTINF:-1 tvg-id="okhotairybalka.ru@sd" group-title="Wildlife & Outdoors",Okhota i rybalka (1080p)
-https://stream8.cinerama.uz/1038/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="horsecountrytv.uk@sd" group-title="Wildlife & Outdoors",Horse & Country TV (1080p)
 https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 #EXTINF:-1 tvg-id="peertvsouthtyrol.it@sd" group-title="Wildlife & Outdoors",Peer TV South Tyrol (1280p)
@@ -823,6 +821,8 @@ https://stream.swamiji.tv/YogaIPTV/smil:YogaStream.smil/playlist.m3u8
 https://stream.swamiji.tv/YogaIPTV/smil:YogaStreamAU.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="cottagelife.ca@sd" group-title="Wildlife & Outdoors",Cottage Life (720p)
 http://185.246.209.113/CottageLife/index.m3u8
+#EXTINF:-1 tvg-id="okhotairybalka.ru@sd" group-title="Wildlife & Outdoors",Okhota i rybalka (576p)
+http://185.121.1.163:8083/OhotaRybalka/index.m3u8
 #EXTINF:-1 tvg-id="outdoorchannel.us@hd" group-title="Wildlife & Outdoors",Outdoor Channel HD (720p)
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
 #EXTINF:-1 tvg-id="classictvcrimedrama.us@sd" group-title="Classic Movies & TV",Classic TV Crime Drama
@@ -855,6 +855,8 @@ https://jmp2.uk/plu-5f7794a788d29000079d2f07.m3u8
 https://jmp2.uk/plu-68939e206727ec919bb39061.m3u8
 #EXTINF:-1 tvg-id="ilovelucy.us@ca" group-title="Classic Movies & TV",I Love Lucy CA
 https://jmp2.uk/plu-63a2f1dda0d69700078b7cba.m3u8
+#EXTINF:-1 tvg-id="riahtv.us@hd" group-title="Classic Movies & TV",Riah TV (720p)
+https://tv.riahstudio.com/live.m3u8
 #EXTINF:-1 tvg-id="becker.se@se" group-title="Classic Movies & TV",Becker (Sweden)
 https://jmp2.uk/plu-672e16f5daad7f0008929a0d.m3u8
 #EXTINF:-1 tvg-id="theloop.us@sd" group-title="Classic Movies & TV",The Loop (1080p)
@@ -879,8 +881,6 @@ https://rpn.bozztv.com/gusa/gusa-tvstallyho/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-nostalgia/index.m3u8
 #EXTINF:-1 tvg-id="theandygriffithshow.us@sd" group-title="Classic Movies & TV",The Andy Griffith Show
 https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
-#EXTINF:-1 tvg-id="thebeverlyhillbillies.us@ca" group-title="Classic Movies & TV",The Beverly Hillbillies
-https://jmp2.uk/plu-6565fefdc917a50008485cc6.m3u8
 #EXTINF:-1 tvg-id="plutotvfantastic.us@sd" group-title="TV Series",Pluto TV Fantastic
 https://jmp2.uk/plu-5b64a245a202b3337f09e51d.m3u8
 #EXTINF:-1 tvg-id="plutotvsanctuary.us@sd" group-title="TV Series",Pluto TV Sanctuary
@@ -912,19 +912,21 @@ https://ice4.somafm.com/groovesalad-128-mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",Heart 80s
 https://media-ssl.musicradio.com/Heart80sMP3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Secret Agent (128k MP3)
-https://ice4.somafm.com/secretagent-128-mp3
+https://ice5.somafm.com/secretagent-128-mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Underground 80s (128k MP3)
-https://ice2.somafm.com/u80s-128-mp3
+https://ice6.somafm.com/u80s-128-mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Space Station Soma (128k AAC)
-https://ice4.somafm.com/spacestation-128-aac
-#EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM PopTron (128k MP3)
-https://ice2.somafm.com/poptron-128-mp3
+https://ice6.somafm.com/spacestation-128-aac
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",WALM - Old Time Radio Opus
 https://icecast.walmradio.com:8443/otr_opus
+#EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM PopTron (128k MP3)
+https://ice2.somafm.com/poptron-128-mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",TMM 1
 https://listen-msmn.sharp-stream.com/nme1.mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Indie Pop Rocks! (128k AAC)
-https://ice2.somafm.com/indiepop-128-aac
+https://ice4.somafm.com/indiepop-128-aac
+#EXTINF:-1 tvg-id="" group-title="English Internet Radio",181.FM - Highway 181
+https://listen.181fm.com/181-highway_128k.mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Left Coast 70s (320k MP3)
 https://ice5.somafm.com/seventies-320-mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",Gold
@@ -939,20 +941,20 @@ https://media-ssl.musicradio.com/ChillMP3
 https://media-ssl.musicradio.com/HeartDanceMP3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",Heart 90s
 https://media-ssl.musicradio.com/Heart90sMP3
-#EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Lush (128k MP3)
-https://ice4.somafm.com/lush-128-mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",TMM 2
 https://listen-msmn.sharp-stream.com/nme2.mp3
+#EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Lush (128k MP3)
+https://ice5.somafm.com/lush-128-mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",Fox News Radio
 https://live.amperwave.net/direct/foxnewsradio-foxnewsradioaac-imc?source=fnr.web
-#EXTINF:-1 tvg-id="" group-title="English Internet Radio",181.FM - Kickin' Country
-https://listen.181fm.com/181-kickincountry_128k.mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",70s 80s Disco Funk ModernSoul Boogie
 https://discofunk.streamingmedia.it/usa
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",metal rock radio
 https://kathy.torontocast.com:2800/;
+#EXTINF:-1 tvg-id="" group-title="English Internet Radio",181.FM - True Blues
+https://listen.181fm.com/181-blues_128k.mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",SomaFM Metal Detector (128k AAC)
-https://ice2.somafm.com/metal-128-aac
+https://ice4.somafm.com/metal-128-aac
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",SmoothJazz.com 128k mp3
 https://smoothjazz.cdnstream1.com/2585_128.mp3
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",MSNBC
@@ -969,5 +971,3 @@ https://streaming.radiostreamlive.com/radiocountrylive_devices
 https://stream3.megarockradio.net:80/
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",# RdMix Classic Rock 70s 80s 90s
 https://cast1.torontocast.com:4610/stream
-#EXTINF:-1 tvg-id="" group-title="English Internet Radio",CBC Radio 1 Toronto
-https://cbcradiolive.akamaized.net/hls/live/2041036/ES_R1ETR/master.m3u8
