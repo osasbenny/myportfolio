@@ -1,5 +1,5 @@
 #EXTM3U
-# OSAS LIVE | Updated 2026-12-20 10:51 UTC
+# OSAS LIVE | Updated 2026-12-26
 # Publicly indexed streams; geo restrictions, codec limitations, and availability vary.
 #EXTINF:-1 tvg-id="" group-title="News & Current Affairs",Al Jazeera English
 https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
@@ -971,3 +971,7 @@ https://listen.181fm.com/181-90scountry_128k.mp3
 https://streaming.radiostreamlive.com/radiocountrylive_devices
 #EXTINF:-1 tvg-id="" group-title="English Internet Radio",Megarock Radio 320k
 https://stream3.megarockradio.net:80/
+#EXTINF:-1 tvg-id="NollyAfrica.uk@SD" group-title="Movies",Nolly Africa HD (DistroTV LATAM)
+https://amg02784-amg02784c1-distrotv-latam-5650.playouts.now.amagi.tv/playlist/amg02784-nollyafricafast-nollyafricahd-distrotvlatam/playlist.m3u8
+#EXTINF:-1 tvg-id="NollyAfrica.uk@SD" group-title="Movies",Nolly Africa HD (DistroTV US)
+https://amg02784-amg02784c1-distrotv-us-3394.playouts.now.amagi.tv/playlist/amg02784-nollyafricafast-nollyafricahd-distrotvus/playlist.m3u8
