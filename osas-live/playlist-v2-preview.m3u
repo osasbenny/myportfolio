@@ -1,0 +1,47 @@
+#EXTM3U
+# OSAS LIVE 2.0 PREVIEW
+# Preview branch only. Main playlist is intentionally unchanged pending playback confirmation from Nigeria.
+# Manifest checks performed 2026-12-26. HLS manifest response is not a guarantee of playback in every region.
+# Xumo/FAST channels may be region-restricted; test from your Nigerian ISP before promoting.
+
+#EXTINF:-1 tvg-id="" group-title="Music",TRACE Naija
+https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8
+#EXTINF:-1 tvg-id="" group-title="Music",TRACE Urban International
+https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8
+#EXTINF:-1 tvg-id="99991117" group-title="Music",Stingray Hit List
+https://dbrb49pjoymg4.cloudfront.net/10001/99991117/hls/master.m3u8?ads.xumo_channelId=99991117&ads.caid=StingrayHitlist
+
+#EXTINF:-1 tvg-id="99991709" group-title="Movies & Family",Hallmark Movies & More
+https://live-content.xumo.com/2777/content/XM0A3KA9TH0MIF/28619358/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="Movies & Family",Gravitas Movies
+https://live-content.xumo.com/247/content/XM0G0O0RJZO1YI/28951884/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="Movies & Family",Stash TV
+https://live-content.xumo.com/2492/content/XM05186LJL6LRR/26236581/master.m3u8
+
+#EXTINF:-1 tvg-id="99991107" group-title="Kids & Cartoons",Xumo Free Kids TV
+https://live-content.xumo.com/202/content/XM0DJXNYJFWQ56/25690543/master.m3u8
+#EXTINF:-1 tvg-id="99951209" group-title="Kids & Cartoons",Baby Shark TV
+https://live-content.xumo.com/3871/content/XM0FKMA8SE6QS6/26415267/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="Kids & Cartoons",Barney & Friends
+https://live-content.xumo.com/1854/content/XM04GBU73G83F3/29156790/master.m3u8
+#EXTINF:-1 tvg-id="" group-title="Kids & Cartoons",All Babies Channel
+https://live-content.xumo.com/186/content/XM06S1O0GSH60F/26164746/master.m3u8
+#EXTINF:-1 tvg-id="99991268" group-title="Kids & Cartoons",Toon Goggles
+https://dbrb49pjoymg4.cloudfront.net/10001/99991268/hls/tg.m3u8?ads.xumo_channelId=99991268&ads.caid=ToonGoggles
+
+#EXTINF:-1 tvg-id="99951231" group-title="Wildlife & Nature",BBC Earth (Xumo feed)
+https://dbrb49pjoymg4.cloudfront.net/10001/99951231/hls/playlist.m3u8?ads.xumo_channelId=99951231&ads.caid=BBCEarth
+#EXTINF:-1 tvg-id="" group-title="Wildlife & Nature",WildEarth
+https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
+#EXTINF:-1 tvg-id="99991197" group-title="Wildlife & Nature",NatureVision
+https://live-content.xumo.com/133/content/XM0GWK53BF5FUD/18425977/master.m3u8
+#EXTINF:-1 tvg-id="99991398" group-title="Wildlife & Nature",Love Nature
+https://dbrb49pjoymg4.cloudfront.net/10001/99991398/hls/playlist.m3u8?ads.xumo_channelId=99991398&ads.caid=LoveNature
+#EXTINF:-1 tvg-id="99991252" group-title="Wildlife & Nature",Stingray Naturescape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8
+
+#EXTINF:-1 tvg-id="99991638" group-title="Documentaries",DOCUMENTARY+
+https://dbrb49pjoymg4.cloudfront.net/10001/99991638/hls/playlist.m3u8?ads.xumo_channelId=99991638&ads.caid=DocumentaryPlus
+
+# NOTE: No Nat Geo-branded free official direct feed was confirmed in this validation pass.
+# NOTE: A dedicated children's-movies channel was not added because the candidate Pluto TV Kids Movie Club feed is region-dependent.
